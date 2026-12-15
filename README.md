@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-![Typing SVG](https://readme-typing-svg.demolab.com/?lines=First+line+of+text;Second+line+of+text)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0E0319&background=FF127E00&width=435&lines=%E8%82%AE%E8%84%8F%E9%83%BD%E8%A7%86%E8%80%8C%E4%B8%8D%E8%A7%81%EF%BC%8C%E5%87%BA%E6%B7%A4%E6%B3%A5%E4%B8%8D%E6%9F%93%E7%9A%84%E8%8E%B2%E3%80%82)](https://git.io/typing-svg)
