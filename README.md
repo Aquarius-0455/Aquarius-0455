@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 👋, I'm Lit.
 
 <!--
 **Aquarius-0455/Aquarius-0455** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
